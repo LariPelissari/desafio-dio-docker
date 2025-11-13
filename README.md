@@ -111,9 +111,9 @@ Comunicação entre serviços via redes Docker;
 Persistência de dados com volumes.
 ---
 
-🧑‍💻 Autora
+###🧑‍💻 Autora
 
-👩‍💻 Larissa Pelissari
+ Larissa Pelissari
 
  Desenvolvedora de Software apaixonada por criar experiências digitais inteligentes e acessíveis.
 
