@@ -109,9 +109,10 @@ Gerenciamento de containers com Docker Compose;
 Comunicação entre serviços via redes Docker;
 
 Persistência de dados com volumes.
+
 ---
 
-###🧑‍💻 Autora
+### 🧑‍💻 Autora
 
  Larissa Pelissari
 
